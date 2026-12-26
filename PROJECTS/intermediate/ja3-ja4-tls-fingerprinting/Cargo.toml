@@ -50,7 +50,7 @@ clap = { version = "4", features = ["derive"] }
 
 hkdf = "0.13"
 aes = "0.8"
-aes-gcm = "0.10"
+aes-gcm = "0.11"
 
 [workspace.lints.rust]
 unsafe_code = "forbid"
